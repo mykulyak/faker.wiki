@@ -26,5 +26,6 @@ On my M1 Mac / Apple Clang 15.x
 
 - library size decreased from 12.4 Mb to 8.0 Mb
 - compilation time decreased from 560 sec to 65 sec
+- I am able to built the library with gcc-13 (faker-cxx often timed out)
 
 I still have to write benchmarks, but I expect increase in runtime performance for most routines, for some of them as large as x2.
