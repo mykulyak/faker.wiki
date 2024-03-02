@@ -20,6 +20,8 @@ Long story short - I needed a library for generating random data, but no existin
 
 **naming conventions**. The fork uses conventions similar to that of standard library, i.e. `snake_case_for_everything`. Also, I replaced classes with static methods with namespaces. Namespaces are extensible, whereas classes aren't. Also, namespaces better suit this case (simple grouping of functions with similar purpose).
 
+**replacing git submodules with package managers**. Using submodules are fine until libraries aren't nested and/or duplicated. In my case  use this library as part of a larger project which also depends on `fmt` and `googletest` of different versions, and obviously it didn't work together. I decided to switch to using CMake's `find_package` and package manager, of which `vcpkg` will be the first.
+
 ## Outcomes
 
 On my M1 Mac / Apple Clang 15.x
