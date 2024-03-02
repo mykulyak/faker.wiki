@@ -7,9 +7,9 @@ Long story short - I needed a library for generating random data, but no existin
 ## Things I needed
 
 - make the library work with C++ 17
-- make it compile fast (faker-cxx needed almost 8 min to compile on my M1 Mac)
+- make it compile fast
 - make it work fast
-- get it reasonably fast (within a week)
+- get it reasonably fast
 
 ## Things I changed
 
@@ -25,7 +25,7 @@ Long story short - I needed a library for generating random data, but no existin
 
 ## Outcomes
 
-On my M1 Mac / Apple Clang 15.x
+On my M1 Mac / Apple Clang 15.x / c++17 / c++20
 
 - library size decreased from 12.4 Mb to 8.0 Mb
 - compilation time decreased from 560 sec to 65 sec
