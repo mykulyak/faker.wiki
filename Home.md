@@ -9,7 +9,7 @@ Long story short - I needed a library for generating random data, but no existin
 - make the library work with C++ 17
 - make it compile fast (faker-cxx needed almost 8 min to compile on my M1 Mac)
 - make it work fast
-- get it reasonably fast (a week)
+- get it reasonably fast (within a week)
 
 ## Things I changed
 
