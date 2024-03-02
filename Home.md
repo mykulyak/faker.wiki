@@ -15,7 +15,7 @@ Long story short - I needed a library for generating random data, but no existin
 
 **made the library compatible with C++ 17**. In this mode it uses [tcb-span](https://github.com/tcbrindle/span) instead of `std::span`.
 
-**optimized static data**. Instead of `std::vector<std::string>` the fork uses `std::array<std::string_view>` in most of places. I also placed data in separate `.cpp` files, to reduce the compilation overhead.
+**optimized static data**. Instead of `std::vector<std::string>` the fork uses `std::array<std::string_view>` in most of places. This allowed precompute most of string data (array data and string lengths are computed at build time). I also placed data in separate `.cpp` files, to reduce the compilation overhead.
 
 **optimized generator code**. In most places static data is precalculated. `std::map` and `std::set` were replaced by `std::unordered_map` and `std::unordered_set`, because the latter are up to x2 faster for querying. In many places `std::string` were replaced with `std::string_view`.
 
